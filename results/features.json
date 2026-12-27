@@ -1,0 +1,686 @@
+[
+ {
+  "feature": 2474,
+  "kind": "fires on one token",
+  "token": ".",
+  "share_of_strongest": 1.0,
+  "fires_on_share_of_tokens": 0.045310507015306124,
+  "commonest_tokens": [
+   [
+    ".",
+    0.9070595997360897
+   ],
+   [
+    "!",
+    0.023202111282164064
+   ],
+   [
+    "\n",
+    0.01717616010556411
+   ],
+   [
+    ".\"",
+    0.008379151088629865
+   ],
+   [
+    "!\"",
+    0.0075214427094787775
+   ],
+   [
+    ",",
+    0.00670771937541236
+   ]
+  ],
+  "places": [
+   ".\nThe brown dog played with the file[.] He would",
+   " day, Tim went to the forest to play[.] He saw",
+   ", it was time for Tim's birthday party[.] His mom"
+  ]
+ },
+ {
+  "feature": 251,
+  "kind": "fires on one token",
+  "token": "\n",
+  "share_of_strongest": 1.0,
+  "fires_on_share_of_tokens": 0.023876953125,
+  "commonest_tokens": [
+   [
+    "\n",
+    0.9268394474354159
+   ],
+   [
+    ".",
+    0.007261800425691749
+   ],
+   [
+    "<|endoftext|>",
+    0.006719252118025124
+   ],
+   [
+    " \"",
+    0.0039230416092817496
+   ],
+   [
+    "One",
+    0.0038395726388714994
+   ],
+   [
+    "But",
+    0.0034222277868202495
+   ]
+  ],
+  "places": [
+   " was so happy to hear her play again.[\n]<|endoftext|>\n",
+   " You can come back when I am finished.\"[\n]Ad",
+   " with your friends, something good will happen.\"[\n]Mia thought"
+  ]
+ },
+ {
+  "feature": 2731,
+  "kind": "fires on one token",
+  "token": " a",
+  "share_of_strongest": 1.0,
+  "fires_on_share_of_tokens": 0.019482421875,
+  "commonest_tokens": [
+   [
+    " a",
+    0.9319727891156463
+   ],
+   [
+    " the",
+    0.013503145619149915
+   ],
+   [
+    " was",
+    0.010996879954989514
+   ],
+   [
+    ",",
+    0.0053194210014833
+   ],
+   [
+    " not",
+    0.004501048539716638
+   ],
+   [
+    " The",
+    0.003887269193391642
+   ]
+  ],
+  "places": [
+   "<|endoftext|>\nOnce upon a time, there was[ a] little boy",
+   "<|endoftext|>\nOnce upon a time, there was[ a] little girl",
+   "<|endoftext|>\nOnce upon a time, there was[ a] barber."
+  ]
+ },
+ {
+  "feature": 2567,
+  "kind": "fires on one token",
+  "token": ",",
+  "share_of_strongest": 1.0,
+  "fires_on_share_of_tokens": 0.014886599170918367,
+  "commonest_tokens": [
+   [
+    ",",
+    0.9124439386839815
+   ],
+   [
+    " and",
+    0.005957560747037955
+   ],
+   [
+    " happy",
+    0.003547760894303501
+   ],
+   [
+    " was",
+    0.0032130664703126045
+   ],
+   [
+    " knew",
+    0.0031461275855144254
+   ],
+   [
+    " forever",
+    0.0029453109311198874
+   ]
+  ],
+  "places": [
+   " his friends. They all had a great time[,] and Max",
+   " his foot gently. Dad felt a little better[,] but he",
+   " then gave Susie some flowers and flew away[,] leaving"
+  ]
+ },
+ {
+  "feature": 900,
+  "kind": "fires on one token",
+  "token": "<|endoftext|>",
+  "share_of_strongest": 1.0,
+  "fires_on_share_of_tokens": 0.0054468271683673465,
+  "commonest_tokens": [
+   [
+    "<|endoftext|>",
+    0.9004756677643615
+   ],
+   [
+    " fix",
+    0.03915111598975485
+   ],
+   [
+    " but",
+    0.005122575923893158
+   ],
+   [
+    " decorate",
+    0.0038419319429198683
+   ],
+   [
+    ".",
+    0.0027442371020856204
+   ],
+   [
+    " toy",
+    0.002561287961946579
+   ]
+  ],
+  "places": [
+   " not fit where they do not belong.\n[<|endoftext|>]\nOnce",
+   " felt proud of helping the harmless snake.\n[<|endoftext|>]\nOnce",
+   ". They learn that family is special.\n[<|endoftext|>]\nOnce"
+  ]
+ },
+ {
+  "feature": 2516,
+  "kind": "fires on one token",
+  "token": " there",
+  "share_of_strongest": 1.0,
+  "fires_on_share_of_tokens": 0.003778698979591837,
+  "commonest_tokens": [
+   [
+    " there",
+    0.9100738396624473
+   ],
+   [
+    " a",
+    0.03270042194092827
+   ],
+   [
+    " three",
+    0.019251054852320676
+   ],
+   [
+    " was",
+    0.0058016877637130804
+   ],
+   [
+    " There",
+    0.003428270042194093
+   ],
+   [
+    " it",
+    0.0031645569620253164
+   ]
+  ],
+  "places": [
+   ".\n<|endoftext|>\nOnce upon a time,[ there] was a",
+   ".\n<|endoftext|>\nOnce upon a time,[ there] was a",
+   ".\n<|endoftext|>\nOnce upon a time,[ there] was a"
+  ]
+ },
+ {
+  "feature": 2558,
+  "kind": "fires on one token",
+  "token": " named",
+  "share_of_strongest": 1.0,
+  "fires_on_share_of_tokens": 0.003213687818877551,
+  "commonest_tokens": [
+   [
+    " named",
+    0.9255813953488372
+   ],
+   [
+    ",",
+    0.01674418604651163
+   ],
+   [
+    " is",
+    0.013023255813953489
+   ],
+   [
+    " called",
+    0.009302325581395349
+   ],
+   [
+    "Hi",
+    0.007751937984496124
+   ],
+   [
+    " to",
+    0.004341085271317829
+   ]
+  ],
+  "places": [
+   ", Bob met his friend, a little bird[ named] Sue.",
+   ". One day, Tom met a little bird[ named] Tim who",
+   " to them.\nOne day, a bird[ named] Sally came"
+  ]
+ },
+ {
+  "feature": 3152,
+  "kind": "fires on one token",
+  "token": " was",
+  "share_of_strongest": 1.0,
+  "fires_on_share_of_tokens": 0.0022052375637755103,
+  "commonest_tokens": [
+   [
+    " was",
+    0.947582467239042
+   ],
+   [
+    ",",
+    0.01762313601446001
+   ],
+   [
+    " lived",
+    0.0076818798011748755
+   ],
+   [
+    ".",
+    0.0036150022593764122
+   ],
+   [
+    " but",
+    0.0022593764121102574
+   ],
+   [
+    " to",
+    0.0018075011296882061
+   ]
+  ],
+  "places": [
+   "\n<|endoftext|>\nOnce upon a time, there[ was] a tall",
+   "\n<|endoftext|>\nOnce upon a time, there[ was] a little",
+   "\n<|endoftext|>\nOnce upon a time, there[ was] a big"
+  ]
+ },
+ {
+  "feature": 1075,
+  "kind": "fires before one token",
+  "token": " day",
+  "share_of_strongest": 0.925,
+  "fires_on_share_of_tokens": 0.008544921875,
+  "commonest_tokens": [
+   [
+    "One",
+    0.33002915451895043
+   ],
+   [
+    " One",
+    0.18542274052478133
+   ],
+   [
+    " laughed",
+    0.09166180758017493
+   ],
+   [
+    " one",
+    0.08221574344023323
+   ],
+   [
+    " next",
+    0.03498542274052478
+   ],
+   [
+    " P",
+    0.02600583090379009
+   ]
+  ],
+  "places": [
+   " dropped them or spilled juice on them.[ One] day,",
+   " yes. John was so happy!\nThe[ next] day,",
+   " it and said he was sorry.\nThe[ next] day,"
+  ]
+ },
+ {
+  "feature": 2157,
+  "kind": "fires before one token",
+  "token": ",",
+  "share_of_strongest": 0.9,
+  "fires_on_share_of_tokens": 0.007450773278061224,
+  "commonest_tokens": [
+   [
+    " Tim",
+    0.09442289688377692
+   ],
+   [
+    " Lily",
+    0.07516383576300656
+   ],
+   [
+    " Tom",
+    0.05603851812224154
+   ],
+   [
+    " Ben",
+    0.03397084392135884
+   ],
+   [
+    "Mom",
+    0.03049351344121974
+   ],
+   [
+    " Max",
+    0.023672595960946903
+   ]
+  ],
+  "places": [
+   "One day, Anna's mom said, \"[Anna], you",
+   " He saw the weird fork and laughed. \"[Tim], that",
+   " with her friends. Her mom said, \"[Lily], you"
+  ]
+ },
+ {
+  "feature": 2026,
+  "kind": "neither",
+  "token": null,
+  "share_of_strongest": 0.235,
+  "fires_on_share_of_tokens": 0.01867725605867347,
+  "commonest_tokens": [
+   [
+    " dog",
+    0.04657738889185296
+   ],
+   [
+    " bird",
+    0.04385637304593715
+   ],
+   [
+    " tree",
+    0.04188230272635117
+   ],
+   [
+    " cat",
+    0.03291895641039321
+   ],
+   [
+    " box",
+    0.02859734300805634
+   ],
+   [
+    " ball",
+    0.026089740169663343
+   ]
+  ],
+  "places": [
+   "Rocky, be careful! The big[ wave] is coming",
+   " and swam fast to hide.\nThe big[ fish] went away",
+   " played and had fun, but then the big[ fish] got hungry"
+  ]
+ },
+ {
+  "feature": 3260,
+  "kind": "neither",
+  "token": null,
+  "share_of_strongest": 0.215,
+  "fires_on_share_of_tokens": 0.01813915019132653,
+  "commonest_tokens": [
+   [
+    " the",
+    0.07762456737900346
+   ],
+   [
+    "\n",
+    0.05685875954512992
+   ],
+   [
+    ".",
+    0.048728231610174144
+   ],
+   [
+    " Tim",
+    0.029555567763555456
+   ],
+   [
+    " they",
+    0.0237872878097017
+   ],
+   [
+    " mom",
+    0.021809591825523264
+   ]
+  ],
+  "places": [
+   " as Kitty played with the ball.\nAs[ time] went by",
+   " show her mom and dad.\nBut as[ Mia] walked,",
+   " came closer to the boat.\nAs the[ fish] got closer"
+  ]
+ },
+ {
+  "feature": 3865,
+  "kind": "neither",
+  "token": null,
+  "share_of_strongest": 0.165,
+  "fires_on_share_of_tokens": 0.016067442602040818,
+  "commonest_tokens": [
+   [
+    " time",
+    0.183763334160258
+   ],
+   [
+    ".",
+    0.03863805507318283
+   ],
+   [
+    "Once",
+    0.020156288762093775
+   ],
+   [
+    "er",
+    0.01662118580997271
+   ],
+   [
+    "c",
+    0.013024063507814439
+   ],
+   [
+    "m",
+    0.011783676507070205
+   ]
+  ],
+  "places": [
+   " but they also were more active and vi[br]ant.",
+   ". He kept demanding and d[em]anding",
+   " is another friend. She draws a un[ic]orn."
+  ]
+ },
+ {
+  "feature": 2186,
+  "kind": "neither",
+  "token": null,
+  "share_of_strongest": 0.115,
+  "fires_on_share_of_tokens": 0.015758529974489795,
+  "commonest_tokens": [
+   [
+    " it",
+    0.035791071202731756
+   ],
+   [
+    " you",
+    0.018717592007082333
+   ],
+   [
+    ".",
+    0.017958770709497914
+   ],
+   [
+    " her",
+    0.016694068546857215
+   ],
+   [
+    " friends",
+    0.01587201214114076
+   ],
+   [
+    " was",
+    0.01574554192487669
+   ]
+  ],
+  "places": [
+   " started to work with the dough. He made[ bread], cookies",
+   " Snowy made a face that made her[ friends] laugh.",
+   " noise. It hurt her ears and made her[ toys] fall."
+  ]
+ },
+ {
+  "feature": 166,
+  "kind": "neither",
+  "token": null,
+  "share_of_strongest": 0.245,
+  "fires_on_share_of_tokens": 0.01525131536989796,
+  "commonest_tokens": [
+   [
+    "s",
+    0.06742894478928455
+   ],
+   [
+    "er",
+    0.02391375367526952
+   ],
+   [
+    " story",
+    0.023391048676902972
+   ],
+   [
+    " place",
+    0.02306435805292388
+   ],
+   [
+    " book",
+    0.01836001306762496
+   ],
+   [
+    "ers",
+    0.014831754328650767
+   ]
+  ],
+  "places": [
+   " with his mom. They saw a big net[work] of seat",
+   ". They laughed and laughed as they watched the[ video] together.",
+   " a little girl named Lily wanted to make a[ video]. She"
+  ]
+ },
+ {
+  "feature": 1434,
+  "kind": "neither",
+  "token": null,
+  "share_of_strongest": 0.23,
+  "fires_on_share_of_tokens": 0.014262794961734694,
+  "commonest_tokens": [
+   [
+    " and",
+    0.03793753929993712
+   ],
+   [
+    " mom",
+    0.03779780619017676
+   ],
+   [
+    " him",
+    0.03549220987913086
+   ],
+   [
+    " her",
+    0.029483686159435477
+   ],
+   [
+    " it",
+    0.023754628659260812
+   ],
+   [
+    " them",
+    0.023614895549500452
+   ]
+  ],
+  "places": [
+   " was a beautiful stone. The cat showed the[ stone] to its",
+   "The baby was very happy. He showed his[ mom] and dad",
+   " lion. When he finished, he showed his[ mom] and dad"
+  ]
+ },
+ {
+  "feature": 546,
+  "kind": "neither",
+  "token": null,
+  "share_of_strongest": 0.245,
+  "fires_on_share_of_tokens": 0.014048549107142858,
+  "commonest_tokens": [
+   [
+    " rock",
+    0.038374237480493685
+   ],
+   [
+    " bug",
+    0.027947226556958433
+   ],
+   [
+    " frog",
+    0.026102993332387574
+   ],
+   [
+    " stick",
+    0.023833167825223437
+   ],
+   [
+    " hole",
+    0.016952759256632147
+   ],
+   [
+    " lion",
+    0.012554972336501631
+   ]
+  ],
+  "places": [
+   " the spear at the monster and shouted a magical[ spell]. Suddenly",
+   " pin back.\nLucy asked Tim for her[ pin]. Tim",
+   " Sam, \u201cI can help you learn to[ spell] your name"
+  ]
+ },
+ {
+  "feature": 568,
+  "kind": "neither",
+  "token": null,
+  "share_of_strongest": 0.135,
+  "fires_on_share_of_tokens": 0.01346061862244898,
+  "commonest_tokens": [
+   [
+    " there",
+    0.03568255848386141
+   ],
+   [
+    " little",
+    0.02331951436185964
+   ],
+   [
+    " dog",
+    0.016508735564110158
+   ],
+   [
+    " red",
+    0.016286644951140065
+   ],
+   [
+    " ball",
+    0.015546342907906427
+   ],
+   [
+    " happy",
+    0.013991708617115784
+   ]
+  ],
+  "places": [
+   " upon a time, there was a big,[ fierce] dog named",
+   " waved her hands. Suddenly, a big,[ colorful] ball appeared",
+   " upon a time, there was a big,[ colorful] tent."
+  ]
+ }
+]

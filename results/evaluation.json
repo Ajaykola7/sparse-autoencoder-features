@@ -1,0 +1,2129 @@
+{
+ "tokens": 1003520,
+ "at": 3,
+ "autoencoders": {
+  "topk-4096-k8": {
+   "scored": 3557,
+   "median_same_token": 0.715,
+   "median_best": 0.725,
+   "share_single_minded": 0.3935901040202418,
+   "single_minded": 1400,
+   "different_tokens": 514,
+   "share_about_the_commonest_token": 0.054285714285714284,
+   "commonest_token": [
+    "on",
+    " and"
+   ],
+   "share_on_one_token": 0.3848748945740793,
+   "share_before_one_token": 0.008715209446162496,
+   "never_fired": 0.006103515625,
+   "fire_on_over_a_tenth": 0.0,
+   "exclusive": 280,
+   "share_exclusive": 0.068359375,
+   "exclusive_tokens": 71,
+   "median_share_of_all_firings_on_one_token": 0.4222080707550049,
+   "features": 4096,
+   "k": 8,
+   "l1": 0.0,
+   "active_per_token": 8.0,
+   "unexplained_variance": 0.0975439707582931,
+   "loss_clean": 1.6505960524082184,
+   "loss_spliced": 1.747422307729721,
+   "loss_zero": 8.317764282226562,
+   "loss_recovered": 0.9854771543204122,
+   "minutes": 5.902086551984151,
+   "vectors": 20480000
+  },
+  "topk-4096-k16": {
+   "scored": 4082,
+   "median_same_token": 0.71,
+   "median_best": 0.725,
+   "share_single_minded": 0.37898089171974525,
+   "single_minded": 1547,
+   "different_tokens": 510,
+   "share_about_the_commonest_token": 0.05106658047834518,
+   "commonest_token": [
+    "on",
+    ","
+   ],
+   "share_on_one_token": 0.37114159725624696,
+   "share_before_one_token": 0.007839294463498285,
+   "never_fired": 0.0,
+   "fire_on_over_a_tenth": 0.000244140625,
+   "exclusive": 134,
+   "share_exclusive": 0.03271484375,
+   "exclusive_tokens": 20,
+   "median_share_of_all_firings_on_one_token": 0.32488754391670227,
+   "features": 4096,
+   "k": 16,
+   "l1": 0.0,
+   "active_per_token": 16.0,
+   "unexplained_variance": 0.07525657967295658,
+   "loss_clean": 1.6505960524082184,
+   "loss_spliced": 1.7124203741550446,
+   "loss_zero": 8.317764282226562,
+   "loss_recovered": 0.9907270493835265,
+   "minutes": 4.702174480756124,
+   "vectors": 20480000
+  },
+  "topk-4096-k32": {
+   "scored": 4095,
+   "median_same_token": 0.735,
+   "median_best": 0.755,
+   "share_single_minded": 0.378021978021978,
+   "single_minded": 1548,
+   "different_tokens": 460,
+   "share_about_the_commonest_token": 0.05167958656330749,
+   "commonest_token": [
+    "on",
+    " and"
+   ],
+   "share_on_one_token": 0.37142857142857144,
+   "share_before_one_token": 0.006593406593406593,
+   "never_fired": 0.0,
+   "fire_on_over_a_tenth": 0.0029296875,
+   "exclusive": 43,
+   "share_exclusive": 0.010498046875,
+   "exclusive_tokens": 8,
+   "median_share_of_all_firings_on_one_token": 0.24304267764091492,
+   "features": 4096,
+   "k": 32,
+   "l1": 0.0,
+   "active_per_token": 32.0,
+   "unexplained_variance": 0.06243677315035852,
+   "loss_clean": 1.6505960524082184,
+   "loss_spliced": 1.6994484066963196,
+   "loss_zero": 8.317764282226562,
+   "loss_recovered": 0.9926726981224783,
+   "minutes": 4.471211985747019,
+   "vectors": 20480000
+  },
+  "topk-4096-k64": {
+   "scored": 4096,
+   "median_same_token": 0.765,
+   "median_best": 0.775,
+   "share_single_minded": 0.38232421875,
+   "single_minded": 1566,
+   "different_tokens": 396,
+   "share_about_the_commonest_token": 0.05172413793103448,
+   "commonest_token": [
+    "on",
+    ","
+   ],
+   "share_on_one_token": 0.375,
+   "share_before_one_token": 0.00732421875,
+   "never_fired": 0.0,
+   "fire_on_over_a_tenth": 0.017333984375,
+   "exclusive": 21,
+   "share_exclusive": 0.005126953125,
+   "exclusive_tokens": 7,
+   "median_share_of_all_firings_on_one_token": 0.1979016810655594,
+   "features": 4096,
+   "k": 64,
+   "l1": 0.0,
+   "active_per_token": 64.0,
+   "unexplained_variance": 0.05194296920447371,
+   "loss_clean": 1.6505960524082184,
+   "loss_spliced": 1.6867587268352509,
+   "loss_zero": 8.317764282226562,
+   "loss_recovered": 0.9945760069072057,
+   "minutes": 5.026139299074809,
+   "vectors": 20480000
+  },
+  "topk-1024-k32": {
+   "scored": 1024,
+   "median_same_token": 0.88,
+   "median_best": 0.8925000000000001,
+   "share_single_minded": 0.494140625,
+   "single_minded": 506,
+   "different_tokens": 224,
+   "share_about_the_commonest_token": 0.05928853754940711,
+   "commonest_token": [
+    "on",
+    " and"
+   ],
+   "share_on_one_token": 0.4853515625,
+   "share_before_one_token": 0.0087890625,
+   "never_fired": 0.0,
+   "fire_on_over_a_tenth": 0.0439453125,
+   "exclusive": 0,
+   "share_exclusive": 0.0,
+   "exclusive_tokens": 0,
+   "median_share_of_all_firings_on_one_token": 0.1658622920513153,
+   "features": 1024,
+   "k": 32,
+   "l1": 0.0,
+   "active_per_token": 32.0,
+   "unexplained_variance": 0.09746470802355528,
+   "loss_clean": 1.6505960524082184,
+   "loss_spliced": 1.73526132106781,
+   "loss_zero": 8.317764282226562,
+   "loss_recovered": 0.9873011650912101,
+   "minutes": 3.346124863624573,
+   "vectors": 20480000
+  },
+  "topk-16384-k32": {
+   "scored": 14604,
+   "median_same_token": 0.54,
+   "median_best": 0.55,
+   "share_single_minded": 0.2308271706381813,
+   "single_minded": 3371,
+   "different_tokens": 574,
+   "share_about_the_commonest_token": 0.06229605458320973,
+   "commonest_token": [
+    "on",
+    " and"
+   ],
+   "share_on_one_token": 0.22774582306217475,
+   "share_before_one_token": 0.0030813475760065735,
+   "never_fired": 0.00115966796875,
+   "fire_on_over_a_tenth": 0.00115966796875,
+   "exclusive": 391,
+   "share_exclusive": 0.02386474609375,
+   "exclusive_tokens": 57,
+   "median_share_of_all_firings_on_one_token": 0.35688450932502747,
+   "features": 16384,
+   "k": 32,
+   "l1": 0.0,
+   "active_per_token": 32.0,
+   "unexplained_variance": 0.04861928945922998,
+   "loss_clean": 1.6505960524082184,
+   "loss_spliced": 1.684224396944046,
+   "loss_zero": 8.317764282226562,
+   "loss_recovered": 0.994956127792692,
+   "minutes": 13.46237196524938,
+   "vectors": 20480000
+  },
+  "relu-4096-p5": {
+   "scored": 3995,
+   "median_same_token": 0.62,
+   "median_best": 0.635,
+   "share_single_minded": 0.30638297872340425,
+   "single_minded": 1224,
+   "different_tokens": 384,
+   "share_about_the_commonest_token": 0.04493464052287582,
+   "commonest_token": [
+    "on",
+    " and"
+   ],
+   "share_on_one_token": 0.30012515644555693,
+   "share_before_one_token": 0.006257822277847309,
+   "never_fired": 0.0,
+   "fire_on_over_a_tenth": 0.0009765625,
+   "exclusive": 8,
+   "share_exclusive": 0.001953125,
+   "exclusive_tokens": 7,
+   "median_share_of_all_firings_on_one_token": 0.12228675931692123,
+   "features": 4096,
+   "k": null,
+   "l1": 0.005,
+   "active_per_token": 51.90287089445153,
+   "unexplained_variance": 0.11412785357722466,
+   "loss_clean": 1.6505960524082184,
+   "loss_spliced": 1.7851817905902863,
+   "loss_zero": 8.317764282226562,
+   "loss_recovered": 0.9798136579814883,
+   "minutes": 3.6070770978927613,
+   "vectors": 20480000
+  },
+  "relu-4096-p8": {
+   "scored": 3852,
+   "median_same_token": 0.5953289712831697,
+   "median_best": 0.61,
+   "share_single_minded": 0.29698857736240913,
+   "single_minded": 1144,
+   "different_tokens": 404,
+   "share_about_the_commonest_token": 0.04807692307692308,
+   "commonest_token": [
+    "on",
+    " and"
+   ],
+   "share_on_one_token": 0.29179646936656284,
+   "share_before_one_token": 0.005192107995846314,
+   "never_fired": 0.0,
+   "fire_on_over_a_tenth": 0.0,
+   "exclusive": 12,
+   "share_exclusive": 0.0029296875,
+   "exclusive_tokens": 11,
+   "median_share_of_all_firings_on_one_token": 0.175715371966362,
+   "features": 4096,
+   "k": null,
+   "l1": 0.008,
+   "active_per_token": 21.449492785395407,
+   "unexplained_variance": 0.15379692323569247,
+   "loss_clean": 1.6505960524082184,
+   "loss_spliced": 1.8666203916072845,
+   "loss_zero": 8.317764282226562,
+   "loss_recovered": 0.9675987868083311,
+   "minutes": 3.595659816265106,
+   "vectors": 20480000
+  },
+  "relu-4096-p12": {
+   "scored": 3146,
+   "median_same_token": 0.57,
+   "median_best": 0.5794736842105264,
+   "share_single_minded": 0.2898919262555626,
+   "single_minded": 912,
+   "different_tokens": 391,
+   "share_about_the_commonest_token": 0.03837719298245614,
+   "commonest_token": [
+    "on",
+    ","
+   ],
+   "share_on_one_token": 0.28321678321678323,
+   "share_before_one_token": 0.006675143038779402,
+   "never_fired": 0.000244140625,
+   "fire_on_over_a_tenth": 0.0,
+   "exclusive": 25,
+   "share_exclusive": 0.006103515625,
+   "exclusive_tokens": 15,
+   "median_share_of_all_firings_on_one_token": 0.24391770362854004,
+   "features": 4096,
+   "k": null,
+   "l1": 0.012,
+   "active_per_token": 10.253067203443878,
+   "unexplained_variance": 0.20383782392115513,
+   "loss_clean": 1.6505960524082184,
+   "loss_spliced": 1.9973343908786774,
+   "loss_zero": 8.317764282226562,
+   "loss_recovered": 0.9479931619364723,
+   "minutes": 3.591716134548187,
+   "vectors": 20480000
+  },
+  "relu-4096-p16": {
+   "scored": 2011,
+   "median_same_token": 0.64,
+   "median_best": 0.6464646464646465,
+   "share_single_minded": 0.33963202386872204,
+   "single_minded": 683,
+   "different_tokens": 342,
+   "share_about_the_commonest_token": 0.043923865300146414,
+   "commonest_token": [
+    "on",
+    " and"
+   ],
+   "share_on_one_token": 0.3336648433615117,
+   "share_before_one_token": 0.005967180507210343,
+   "never_fired": 0.0,
+   "fire_on_over_a_tenth": 0.0,
+   "exclusive": 24,
+   "share_exclusive": 0.005859375,
+   "exclusive_tokens": 13,
+   "median_share_of_all_firings_on_one_token": 0.28117358684539795,
+   "features": 4096,
+   "k": null,
+   "l1": 0.016,
+   "active_per_token": 6.224066286670919,
+   "unexplained_variance": 0.24922081571627075,
+   "loss_clean": 1.6505960524082184,
+   "loss_spliced": 2.1430135369300842,
+   "loss_zero": 8.317764282226562,
+   "loss_recovered": 0.9261429339191457,
+   "minutes": 3.5893901030222577,
+   "vectors": 20480000
+  }
+ },
+ "plain": {
+  "axes": {
+   "scored": 512,
+   "median_same_token": 0.4125,
+   "median_best": 0.4275,
+   "share_single_minded": 0.2265625,
+   "single_minded": 116,
+   "different_tokens": 18,
+   "share_about_the_commonest_token": 0.5948275862068966,
+   "commonest_token": [
+    "on",
+    "<|endoftext|>"
+   ],
+   "share_on_one_token": 0.220703125,
+   "share_before_one_token": 0.005859375,
+   "never_fired": 0.0,
+   "fire_on_over_a_tenth": 1.0
+  },
+  "principal": {
+   "scored": 512,
+   "median_same_token": 0.275,
+   "median_best": 0.285,
+   "share_single_minded": 0.0703125,
+   "single_minded": 36,
+   "different_tokens": 16,
+   "share_about_the_commonest_token": 0.16666666666666666,
+   "commonest_token": [
+    "on",
+    "."
+   ],
+   "share_on_one_token": 0.068359375,
+   "share_before_one_token": 0.001953125,
+   "never_fired": 0.0,
+   "fire_on_over_a_tenth": 1.0
+  },
+  "random": {
+   "scored": 512,
+   "median_same_token": 0.44,
+   "median_best": 0.4525,
+   "share_single_minded": 0.21875,
+   "single_minded": 112,
+   "different_tokens": 17,
+   "share_about_the_commonest_token": 0.5982142857142857,
+   "commonest_token": [
+    "on",
+    "<|endoftext|>"
+   ],
+   "share_on_one_token": 0.216796875,
+   "share_before_one_token": 0.001953125,
+   "never_fired": 0.0,
+   "fire_on_over_a_tenth": 1.0
+  },
+  "neurons": {
+   "scored": 1376,
+   "median_same_token": 0.47,
+   "median_best": 0.48,
+   "share_single_minded": 0.12645348837209303,
+   "single_minded": 174,
+   "different_tokens": 90,
+   "share_about_the_commonest_token": 0.14942528735632185,
+   "commonest_token": [
+    "on",
+    " and"
+   ],
+   "share_on_one_token": 0.11918604651162791,
+   "share_before_one_token": 0.007267441860465116,
+   "never_fired": 0.0,
+   "fire_on_over_a_tenth": 1.0
+  }
+ },
+ "removing_a_feature": {
+  "places": 256,
+  "mean_change_feature": 0.13384747505187988,
+  "mean_change_random_direction": 0.0478680357336998,
+  "median_change_feature": 0.05350249260663986,
+  "median_change_random_direction": 0.030247434973716736,
+  "share_of_stream_length_removed": 0.38184207677841187
+ },
+ "swapping_a_feature": {
+  "topk-4096-k8": {
+   "tokens_with_a_feature": 500,
+   "median_share_of_the_features_firings_on_its_token": 0.6320870344056622,
+   "median_share_of_the_tokens_places_its_feature_fires_on": 1.0,
+   "the most similar token": {
+    "places": 426,
+    "distance_before": 3.0743554343639965,
+    "distance_after_swapping_features": 2.0100139206004255,
+    "distance_after_swapping_random_directions": 2.914581298828125,
+    "distance_after_swapping_every_feature": 0.07349397654824413,
+    "share_of_the_way_features": 0.34619989018405584,
+    "share_of_the_way_random_directions": 0.0519699621423001,
+    "share_of_the_way_every_feature": 0.9760945088759888,
+    "share_of_places_closer_features": 0.7910798122065728,
+    "share_of_places_closer_random_directions": 0.4812206572769953
+   },
+   "any token": {
+    "places": 421,
+    "distance_before": 8.518110189188688,
+    "distance_after_swapping_features": 6.103460243931859,
+    "distance_after_swapping_random_directions": 7.934225268148753,
+    "distance_after_swapping_every_feature": 0.22702377935486565,
+    "share_of_the_way_features": 0.28347249467628854,
+    "share_of_the_way_random_directions": 0.06854629818959268,
+    "share_of_the_way_every_feature": 0.9733481048832865,
+    "share_of_places_closer_features": 0.9548693586698337,
+    "share_of_places_closer_random_directions": 0.7600950118764845
+   }
+  },
+  "topk-4096-k16": {
+   "tokens_with_a_feature": 496,
+   "median_share_of_the_features_firings_on_its_token": 0.48593145454777625,
+   "median_share_of_the_tokens_places_its_feature_fires_on": 1.0,
+   "the most similar token": {
+    "places": 444,
+    "distance_before": 2.7424605773375914,
+    "distance_after_swapping_features": 2.0292912388707065,
+    "distance_after_swapping_random_directions": 2.643327180329744,
+    "distance_after_swapping_every_feature": 0.05042891352026312,
+    "share_of_the_way_features": 0.26004725258776074,
+    "share_of_the_way_random_directions": 0.036147610589934986,
+    "share_of_the_way_every_feature": 0.9816118000247719,
+    "share_of_places_closer_features": 0.7477477477477478,
+    "share_of_places_closer_random_directions": 0.47072072072072074
+   },
+   "any token": {
+    "places": 438,
+    "distance_before": 8.680008561643836,
+    "distance_after_swapping_features": 7.235175842563856,
+    "distance_after_swapping_random_directions": 8.343673218330837,
+    "distance_after_swapping_every_feature": 0.15765192084116478,
+    "share_of_the_way_features": 0.16645521819696862,
+    "share_of_the_way_random_directions": 0.03874827322166874,
+    "share_of_the_way_every_feature": 0.9818373542236105,
+    "share_of_places_closer_features": 0.9223744292237442,
+    "share_of_places_closer_random_directions": 0.7077625570776256
+   }
+  },
+  "topk-4096-k32": {
+   "tokens_with_a_feature": 448,
+   "median_share_of_the_features_firings_on_its_token": 0.2975565450477393,
+   "median_share_of_the_tokens_places_its_feature_fires_on": 1.0,
+   "the most similar token": {
+    "places": 474,
+    "distance_before": 3.18209574896575,
+    "distance_after_swapping_features": 2.5692294478919435,
+    "distance_after_swapping_random_directions": 3.0799774298688027,
+    "distance_after_swapping_every_feature": 0.04864812903263398,
+    "share_of_the_way_features": 0.1925983218050561,
+    "share_of_the_way_random_directions": 0.032091529341987335,
+    "share_of_the_way_every_feature": 0.984711921679778,
+    "share_of_places_closer_features": 0.7827004219409283,
+    "share_of_places_closer_random_directions": 0.510548523206751
+   },
+   "any token": {
+    "places": 462,
+    "distance_before": 9.005261441845915,
+    "distance_after_swapping_features": 7.9302638991054515,
+    "distance_after_swapping_random_directions": 8.776080507220644,
+    "distance_after_swapping_every_feature": 0.15149180507247065,
+    "share_of_the_way_features": 0.119374384595336,
+    "share_of_the_way_random_directions": 0.025449670296112226,
+    "share_of_the_way_every_feature": 0.9831774117774622,
+    "share_of_places_closer_features": 0.9004329004329005,
+    "share_of_places_closer_random_directions": 0.670995670995671
+   },
+   "most_similar_pairs": [
+    [
+     ".",
+     "!"
+    ],
+    [
+     ",",
+     " and"
+    ],
+    [
+     " the",
+     " a"
+    ],
+    [
+     " and",
+     ","
+    ],
+    [
+     "\n",
+     " "
+    ],
+    [
+     " a",
+     " an"
+    ],
+    [
+     " to",
+     " for"
+    ],
+    [
+     " was",
+     " is"
+    ],
+    [
+     " it",
+     " the"
+    ],
+    [
+     " They",
+     "They"
+    ],
+    [
+     " He",
+     " She"
+    ],
+    [
+     " \"",
+     " \u201c"
+    ],
+    [
+     " The",
+     "The"
+    ],
+    [
+     " said",
+     " says"
+    ],
+    [
+     " day",
+     " night"
+    ],
+    [
+     " with",
+     " in"
+    ],
+    [
+     " her",
+     " she"
+    ],
+    [
+     " in",
+     " on"
+    ],
+    [
+     " She",
+     " He"
+    ],
+    [
+     " his",
+     " he"
+    ],
+    [
+     " Tim",
+     " Spot"
+    ],
+    [
+     " big",
+     " small"
+    ],
+    [
+     " he",
+     " she"
+    ],
+    [
+     " had",
+     " did"
+    ],
+    [
+     " you",
+     " we"
+    ],
+    [
+     " they",
+     " she"
+    ],
+    [
+     "<|endoftext|>",
+     "\n\n"
+    ],
+    [
+     " not",
+     " never"
+    ],
+    [
+     " happy",
+     " glad"
+    ],
+    [
+     " on",
+     " in"
+    ],
+    [
+     " of",
+     " full"
+    ],
+    [
+     " that",
+     " who"
+    ],
+    [
+     " saw",
+     " heard"
+    ],
+    [
+     " very",
+     " so"
+    ],
+    [
+     "'s",
+     "\u2019"
+    ],
+    [
+     " play",
+     " playing"
+    ],
+    [
+     " little",
+     " small"
+    ],
+    [
+     " she",
+     " he"
+    ],
+    [
+     " time",
+     " day"
+    ],
+    [
+     " mom",
+     " dad"
+    ],
+    [
+     " for",
+     " to"
+    ],
+    [
+     " there",
+     " upon"
+    ],
+    [
+     ".\"",
+     "!\""
+    ],
+    [
+     " named",
+     " who"
+    ],
+    [
+     " wanted",
+     " liked"
+    ],
+    [
+     " friends",
+     " friend"
+    ],
+    [
+     " I",
+     " we"
+    ],
+    [
+     " were",
+     " are"
+    ],
+    [
+     " so",
+     " very"
+    ],
+    [
+     "!\"",
+     ".\""
+    ],
+    [
+     "!",
+     "!\""
+    ],
+    [
+     " bird",
+     " cat"
+    ],
+    [
+     " but",
+     " But"
+    ],
+    [
+     "Once",
+     "One"
+    ],
+    [
+     " all",
+     " both"
+    ],
+    [
+     " It",
+     " The"
+    ],
+    [
+     " went",
+     " walked"
+    ],
+    [
+     " upon",
+     " there"
+    ],
+    [
+     " is",
+     " was"
+    ],
+    [
+     "One",
+     "Once"
+    ],
+    [
+     "s",
+     "ed"
+    ],
+    [
+     " together",
+     " happily"
+    ],
+    [
+     " fun",
+     " great"
+    ],
+    [
+     " help",
+     " helping"
+    ],
+    [
+     "The",
+     " The"
+    ],
+    [
+     " be",
+     " make"
+    ],
+    [
+     " dog",
+     " cat"
+    ],
+    [
+     " girl",
+     " boy"
+    ],
+    [
+     " their",
+     " his"
+    ],
+    [
+     " can",
+     " will"
+    ],
+    [
+     " at",
+     " on"
+    ],
+    [
+     "\"",
+     "They"
+    ],
+    [
+     " cat",
+     " dog"
+    ],
+    [
+     " up",
+     " down"
+    ],
+    [
+     " played",
+     " play"
+    ],
+    [
+     "?\"",
+     "?"
+    ],
+    [
+     " him",
+     " them"
+    ],
+    [
+     " too",
+     " so"
+    ],
+    [
+     "'t",
+     "\u2019"
+    ],
+    [
+     " them",
+     " him"
+    ],
+    [
+     " did",
+     " didn"
+    ],
+    [
+     " ball",
+     " toy"
+    ],
+    [
+     " sad",
+     " happy"
+    ],
+    [
+     " are",
+     " were"
+    ],
+    [
+     " tree",
+     " park"
+    ],
+    [
+     " boy",
+     " girl"
+    ],
+    [
+     " could",
+     " couldn"
+    ],
+    [
+     " have",
+     " need"
+    ],
+    [
+     " loved",
+     " liked"
+    ],
+    [
+     " looked",
+     " tried"
+    ],
+    [
+     " found",
+     " saw"
+    ],
+    [
+     " back",
+     " home"
+    ],
+    [
+     " friend",
+     " friends"
+    ],
+    [
+     " park",
+     " garden"
+    ],
+    [
+     "I",
+     "Let"
+    ],
+    [
+     " go",
+     " went"
+    ],
+    [
+     " toy",
+     " toys"
+    ],
+    [
+     " One",
+     " Every"
+    ],
+    [
+     " liked",
+     " loved"
+    ],
+    [
+     " felt",
+     " was"
+    ],
+    [
+     " would",
+     " will"
+    ],
+    [
+     " But",
+     " but"
+    ],
+    [
+     " ",
+     "\n"
+    ],
+    [
+     " asked",
+     " said"
+    ],
+    [
+     " like",
+     " want"
+    ],
+    [
+     " new",
+     " big"
+    ],
+    [
+     " smiled",
+     " laughed"
+    ],
+    [
+     " started",
+     " tried"
+    ],
+    [
+     " came",
+     " went"
+    ],
+    [
+     "ing",
+     "ed"
+    ],
+    [
+     " want",
+     " wanted"
+    ],
+    [
+     " make",
+     " made"
+    ],
+    [
+     " small",
+     " little"
+    ],
+    [
+     " see",
+     " find"
+    ],
+    [
+     " out",
+     " off"
+    ],
+    [
+     " away",
+     " off"
+    ],
+    [
+     " from",
+     " behind"
+    ],
+    [
+     " made",
+     " make"
+    ],
+    [
+     " playing",
+     " play"
+    ],
+    [
+     " home",
+     " back"
+    ],
+    [
+     " good",
+     " great"
+    ],
+    [
+     " Spot",
+     " Tim"
+    ],
+    [
+     " what",
+     " how"
+    ],
+    [
+     " put",
+     " took"
+    ],
+    [
+     " me",
+     " my"
+    ],
+    [
+     " find",
+     " get"
+    ],
+    [
+     " something",
+     " some"
+    ],
+    [
+     " ran",
+     " run"
+    ],
+    [
+     " box",
+     " book"
+    ],
+    [
+     " thought",
+     " knew"
+    ],
+    [
+     " toys",
+     " toy"
+    ],
+    [
+     " down",
+     " up"
+    ],
+    [
+     " do",
+     " did"
+    ],
+    [
+     " other",
+     " others"
+    ],
+    [
+     " again",
+     " anymore"
+    ],
+    [
+     " took",
+     " take"
+    ],
+    [
+     "ed",
+     "ing"
+    ],
+    [
+     " will",
+     " can"
+    ],
+    [
+     " lived",
+     " loved"
+    ],
+    [
+     " house",
+     " town"
+    ],
+    [
+     " around",
+     " up"
+    ],
+    [
+     " scared",
+     " surprised"
+    ],
+    [
+     " an",
+     " a"
+    ],
+    [
+     " things",
+     " toys"
+    ],
+    [
+     " You",
+     " We"
+    ],
+    [
+     ",\"",
+     "!\""
+    ],
+    [
+     " some",
+     " a"
+    ],
+    [
+     " my",
+     " your"
+    ],
+    [
+     " when",
+     " if"
+    ],
+    [
+     " Mia",
+     " Tim"
+    ],
+    [
+     " then",
+     " soon"
+    ],
+    [
+     " your",
+     " my"
+    ],
+    [
+     " got",
+     " went"
+    ],
+    [
+     " we",
+     " We"
+    ],
+    [
+     " tried",
+     " looked"
+    ],
+    [
+     " knew",
+     " thought"
+    ],
+    [
+     " says",
+     " said"
+    ],
+    [
+     " red",
+     " blue"
+    ],
+    [
+     " who",
+     " where"
+    ],
+    [
+     " know",
+     " see"
+    ],
+    [
+     " get",
+     " find"
+    ],
+    [
+     " about",
+     " how"
+    ],
+    [
+     " car",
+     " ball"
+    ],
+    [
+     " many",
+     " lots"
+    ],
+    [
+     " best",
+     " friends"
+    ],
+    [
+     " more",
+     " better"
+    ],
+    [
+     " man",
+     " lady"
+    ],
+    [
+     " became",
+     " decided"
+    ],
+    [
+     " outside",
+     " inside"
+    ],
+    [
+     " always",
+     " never"
+    ],
+    [
+     " laughed",
+     " smiled"
+    ],
+    [
+     " both",
+     " all"
+    ],
+    [
+     " water",
+     " sun"
+    ],
+    [
+     " room",
+     " kitchen"
+    ],
+    [
+     " into",
+     " over"
+    ],
+    [
+     " because",
+     " when"
+    ],
+    [
+     " excited",
+     " curious"
+    ],
+    [
+     " decided",
+     " wanted"
+    ],
+    [
+     " learned",
+     " learn"
+    ],
+    [
+     " one",
+     " some"
+    ],
+    [
+     "Yes",
+     "No"
+    ],
+    [
+     " as",
+     " while"
+    ],
+    [
+     "er",
+     "ers"
+    ],
+    [
+     " dad",
+     " mom"
+    ],
+    [
+     " So",
+     " Every"
+    ],
+    [
+     " And",
+     " From"
+    ],
+    [
+     " pretty",
+     " shiny"
+    ],
+    [
+     " sun",
+     " sky"
+    ],
+    [
+     "They",
+     " They"
+    ],
+    [
+     "Tom",
+     "They"
+    ],
+    [
+     " inside",
+     " outside"
+    ],
+    [
+     " each",
+     " their"
+    ],
+    [
+     " gave",
+     " took"
+    ],
+    [
+     " sorry",
+     " glad"
+    ],
+    [
+     " long",
+     " soft"
+    ],
+    [
+     " how",
+     " what"
+    ],
+    [
+     " much",
+     " many"
+    ],
+    [
+     " eat",
+     " ate"
+    ],
+    [
+     " walked",
+     " walking"
+    ],
+    [
+     " every",
+     " Every"
+    ],
+    [
+     " kind",
+     " friendly"
+    ],
+    [
+     " take",
+     " took"
+    ],
+    [
+     " old",
+     " small"
+    ],
+    [
+     " food",
+     " toys"
+    ],
+    [
+     " We",
+     " You"
+    ],
+    [
+     " just",
+     " still"
+    ],
+    [
+     " didn",
+     " did"
+    ],
+    [
+     " its",
+     " their"
+    ],
+    [
+     " no",
+     " not"
+    ],
+    [
+     " idea",
+     " agreed"
+    ],
+    [
+     " happened",
+     " unexpected"
+    ],
+    [
+     " special",
+     " important"
+    ],
+    [
+     " rock",
+     " tree"
+    ],
+    [
+     "Thank",
+     " thanked"
+    ],
+    [
+     " over",
+     " around"
+    ],
+    [
+     " heard",
+     " saw"
+    ],
+    [
+     " fast",
+     " loud"
+    ],
+    [
+     " sky",
+     " sun"
+    ],
+    [
+     " careful",
+     " okay"
+    ],
+    [
+     " animals",
+     " people"
+    ],
+    [
+     " lots",
+     " many"
+    ],
+    [
+     " near",
+     " under"
+    ],
+    [
+     " if",
+     " when"
+    ],
+    [
+     " fish",
+     " frog"
+    ],
+    [
+     " better",
+     " more"
+    ],
+    [
+     " am",
+     "'m"
+    ],
+    [
+     " by",
+     " near"
+    ],
+    [
+     " door",
+     " house"
+    ],
+    [
+     "y",
+     "a"
+    ],
+    [
+     " let",
+     " Let"
+    ],
+    [
+     " under",
+     " behind"
+    ],
+    [
+     "'m",
+     " am"
+    ],
+    [
+     " never",
+     " always"
+    ],
+    [
+     " hard",
+     " high"
+    ],
+    [
+     " even",
+     " more"
+    ],
+    [
+     " anymore",
+     " again"
+    ],
+    [
+     " cake",
+     " party"
+    ],
+    [
+     " bear",
+     " squirrel"
+    ],
+    [
+     " after",
+     " before"
+    ],
+    [
+     " lot",
+     " lots"
+    ],
+    [
+     " hurt",
+     " broken"
+    ],
+    [
+     " don",
+     " didn"
+    ],
+    [
+     " opened",
+     " open"
+    ],
+    [
+     "\n\n",
+     "\n"
+    ],
+    [
+     " proud",
+     " glad"
+    ],
+    [
+     " Her",
+     " She"
+    ],
+    [
+     " people",
+     " kids"
+    ],
+    [
+     " high",
+     " far"
+    ],
+    [
+     "Mom",
+     " mom"
+    ],
+    [
+     " surprised",
+     " scared"
+    ],
+    [
+     " run",
+     " ran"
+    ],
+    [
+     " bad",
+     " mean"
+    ],
+    [
+     " ground",
+     " grass"
+    ],
+    [
+     " safe",
+     " warm"
+    ],
+    [
+     " picked",
+     " took"
+    ],
+    [
+     " garden",
+     " forest"
+    ],
+    [
+     " From",
+     " And"
+    ],
+    [
+     " thanked",
+     "Thank"
+    ],
+    [
+     " unexpected",
+     " moral"
+    ],
+    [
+     " end",
+     " moral"
+    ],
+    [
+     " ever",
+     " never"
+    ],
+    [
+     " next",
+     " moral"
+    ],
+    [
+     " shiny",
+     " pretty"
+    ],
+    [
+     " clean",
+     " open"
+    ],
+    [
+     " should",
+     " must"
+    ],
+    [
+     " need",
+     " want"
+    ],
+    [
+     "Let",
+     " Let"
+    ],
+    [
+     " loud",
+     " noise"
+    ],
+    [
+     " great",
+     " good"
+    ],
+    [
+     " come",
+     " go"
+    ],
+    [
+     " blue",
+     " red"
+    ],
+    [
+     " family",
+     " friends"
+    ],
+    [
+     " still",
+     " also"
+    ],
+    [
+     " off",
+     " out"
+    ],
+    [
+     " say",
+     " says"
+    ],
+    [
+     " happily",
+     " agreed"
+    ],
+    [
+     "o",
+     "i"
+    ],
+    [
+     " way",
+     " place"
+    ],
+    [
+     " forest",
+     " garden"
+    ],
+    [
+     " try",
+     " tried"
+    ],
+    [
+     " town",
+     " forest"
+    ],
+    [
+     " listen",
+     " listened"
+    ],
+    [
+     "ly",
+     "l"
+    ],
+    [
+     " while",
+     " as"
+    ],
+    [
+     " until",
+     " every"
+    ],
+    [
+     " jumped",
+     " jump"
+    ],
+    [
+     " show",
+     " play"
+    ],
+    [
+     " frog",
+     " fish"
+    ],
+    [
+     " stick",
+     " rock"
+    ],
+    [
+     " walk",
+     " walking"
+    ],
+    [
+     " soft",
+     " warm"
+    ],
+    [
+     "No",
+     "Yes"
+    ],
+    [
+     " story",
+     " song"
+    ],
+    [
+     " place",
+     " thing"
+    ],
+    [
+     " kids",
+     " people"
+    ],
+    [
+     " open",
+     " opened"
+    ],
+    [
+     " couldn",
+     " could"
+    ],
+    [
+     " met",
+     " saw"
+    ],
+    [
+     " ate",
+     " eat"
+    ],
+    [
+     "It",
+     "That"
+    ],
+    [
+     " warm",
+     " soft"
+    ],
+    [
+     " soon",
+     " then"
+    ],
+    [
+     " being",
+     " helping"
+    ],
+    [
+     " slide",
+     " swing"
+    ],
+    [
+     " flowers",
+     " flower"
+    ],
+    [
+     " or",
+     " anymore"
+    ],
+    [
+     "le",
+     "l"
+    ],
+    [
+     "That",
+     "It"
+    ],
+    [
+     " Let",
+     "Let"
+    ],
+    [
+     " two",
+     " many"
+    ],
+    [
+     " angry",
+     " mean"
+    ],
+    [
+     " fell",
+     " jumped"
+    ],
+    [
+     " wind",
+     " sun"
+    ],
+    [
+     " smile",
+     " hug"
+    ],
+    [
+     " store",
+     " park"
+    ],
+    [
+     " nodded",
+     " agreed"
+    ],
+    [
+     " lost",
+     " broken"
+    ],
+    [
+     " where",
+     " what"
+    ],
+    [
+     " hat",
+     " book"
+    ],
+    [
+     " tired",
+     " hungry"
+    ],
+    [
+     " also",
+     " still"
+    ],
+    [
+     " brave",
+     " curious"
+    ],
+    [
+     " hands",
+     " hand"
+    ],
+    [
+     "Hi",
+     "Hello"
+    ],
+    [
+     " green",
+     " blue"
+    ],
+    [
+     " Now",
+     " From"
+    ],
+    [
+     " magic",
+     " special"
+    ],
+    [
+     "r",
+     "l"
+    ],
+    [
+     " sat",
+     " walked"
+    ],
+    [
+     "at",
+     "o"
+    ],
+    [
+     " game",
+     " party"
+    ],
+    [
+     " s",
+     " b"
+    ],
+    [
+     " noise",
+     " loud"
+    ],
+    [
+     " hand",
+     " hands"
+    ],
+    [
+     "a",
+     "y"
+    ],
+    [
+     " Every",
+     " One"
+    ],
+    [
+     "n",
+     "le"
+    ],
+    [
+     "ie",
+     "o"
+    ],
+    [
+     " jump",
+     " jumped"
+    ],
+    [
+     " work",
+     " worked"
+    ],
+    [
+     "?",
+     "?\""
+    ],
+    [
+     " Do",
+     " Let"
+    ],
+    [
+     " head",
+     " tail"
+    ],
+    [
+     " book",
+     " story"
+    ],
+    [
+     " others",
+     " people"
+    ],
+    [
+     " before",
+     " after"
+    ],
+    [
+     " sunny",
+     " day"
+    ],
+    [
+     "What",
+     "Why"
+    ],
+    [
+     " catch",
+     " reach"
+    ],
+    [
+     " okay",
+     " sorry"
+    ],
+    [
+     " bed",
+     " table"
+    ],
+    [
+     " \u201c",
+     " \""
+    ],
+    [
+     " mean",
+     " bad"
+    ],
+    [
+     "l",
+     "r"
+    ],
+    [
+     " doll",
+     " dress"
+    ],
+    [
+     " squirrel",
+     " bear"
+    ],
+    [
+     "Look",
+     "Let"
+    ],
+    [
+     " party",
+     " dance"
+    ],
+    [
+     " lady",
+     " man"
+    ],
+    [
+     " favorite",
+     " best"
+    ],
+    [
+     " going",
+     " walking"
+    ],
+    [
+     " ice",
+     " cake"
+    ],
+    [
+     "ers",
+     "er"
+    ],
+    [
+     "i",
+     "o"
+    ],
+    [
+     " worked",
+     " work"
+    ],
+    [
+     " dress",
+     " doll"
+    ],
+    [
+     " table",
+     " kitchen"
+    ],
+    [
+     "Hello",
+     "Hi"
+    ],
+    [
+     " kitchen",
+     " garden"
+    ],
+    [
+     " right",
+     " back"
+    ],
+    [
+     " learn",
+     " learned"
+    ],
+    [
+     " rain",
+     " wind"
+    ],
+    [
+     "After",
+     "At"
+    ],
+    [
+     " move",
+     " dance"
+    ],
+    [
+     " hug",
+     " smile"
+    ],
+    [
+     " climb",
+     " climbed"
+    ],
+    [
+     " In",
+     " From"
+    ],
+    [
+     " watched",
+     " listened"
+    ],
+    [
+     " talk",
+     " say"
+    ],
+    [
+     " use",
+     " need"
+    ],
+    [
+     " hole",
+     " box"
+    ],
+    [
+     " moral",
+     " end"
+    ],
+    [
+     " blocks",
+     " toys"
+    ],
+    [
+     " swing",
+     " slide"
+    ],
+    [
+     " p",
+     " b"
+    ],
+    [
+     " important",
+     " special"
+    ],
+    [
+     " flower",
+     " flowers"
+    ],
+    [
+     "At",
+     "After"
+    ],
+    [
+     " grass",
+     " ground"
+    ],
+    [
+     " l",
+     " p"
+    ],
+    [
+     " tail",
+     " head"
+    ],
+    [
+     " B",
+     " S"
+    ],
+    [
+     " curious",
+     " excited"
+    ],
+    [
+     " d",
+     " p"
+    ],
+    [
+     "A",
+     "The"
+    ],
+    [
+     " agreed",
+     " nodded"
+    ],
+    [
+     " walking",
+     " walk"
+    ],
+    [
+     "-",
+     "l"
+    ],
+    [
+     " wait",
+     " listen"
+    ],
+    [
+     "Don",
+     "Why"
+    ]
+   ]
+  },
+  "topk-4096-k64": {
+   "tokens_with_a_feature": 385,
+   "median_share_of_the_features_firings_on_its_token": 0.1801307740982915,
+   "median_share_of_the_tokens_places_its_feature_fires_on": 1.0,
+   "the most similar token": {
+    "places": 463,
+    "distance_before": 3.714140593361906,
+    "distance_after_swapping_features": 3.395501616706601,
+    "distance_after_swapping_random_directions": 3.6600422210363797,
+    "distance_after_swapping_every_feature": 0.0494209108290868,
+    "share_of_the_way_features": 0.08579076872447755,
+    "share_of_the_way_random_directions": 0.014565515484850855,
+    "share_of_the_way_every_feature": 0.9866938502765851,
+    "share_of_places_closer_features": 0.7516198704103672,
+    "share_of_places_closer_random_directions": 0.509719222462203
+   },
+   "any token": {
+    "places": 465,
+    "distance_before": 9.270365528393818,
+    "distance_after_swapping_features": 8.92162574029738,
+    "distance_after_swapping_random_directions": 9.180547373781922,
+    "distance_after_swapping_every_feature": 0.12447431215675928,
+    "share_of_the_way_features": 0.03761877425742244,
+    "share_of_the_way_random_directions": 0.009688739277517788,
+    "share_of_the_way_every_feature": 0.9865728798098077,
+    "share_of_places_closer_features": 0.8193548387096774,
+    "share_of_places_closer_random_directions": 0.632258064516129
+   }
+  }
+ },
+ "same_features_in_a_bigger_dictionary": {
+  "topk-1024-k32 in topk-4096-k32": 0.46742716431617737,
+  "topk-4096-k32 in topk-16384-k32": 0.45488086342811584,
+  "two random directions": 0.22245725989341736
+ }
+}
